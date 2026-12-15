@@ -2,6 +2,7 @@ import { db } from './db.js';
 import { Engine, encodeWav } from './audio.js';
 import { analyzeBeat, envelope, autoLatency } from './analyze.js';
 import { cloud, loggedIn, signIn, signUp, signOut, syncAll, pushLater, fetchBlob } from './sync.js';
+import { seedPresets } from './presets.js';
 
 // ---------- model ----------
 const KINDS = [
@@ -176,6 +177,7 @@ async function useBankBeat(b) {
   const q = cur();
   q.beatName = b.name;
   if (b.bpm) { q.bpm = Math.round(b.bpm * 100) / 100; clampSections(q); }
+  if (typeof b.firstDownbeat === 'number') { q.firstDownbeat = b.firstDownbeat; clampSections(q); }
   save(q); render();
 }
 
@@ -1753,5 +1755,6 @@ setInterval(() => { if (!document.hidden && !engine.recording) syncAll(); }, 200
   setTab(cur() ? 'lyrics' : 'projects');
   refreshInputs();
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+  if (await seedPresets()) { await loadAll(); render(); }
   syncAll();
 })();
