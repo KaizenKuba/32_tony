@@ -10,6 +10,8 @@ Dane zapisują się lokalnie na urządzeniu, a po zalogowaniu także w chmurze (
 - Synchronizacja: logowanie e-mailem i hasłem (Zaloguj / Załóż konto). Projekty, bity i nagrania są takie same na telefonie i komputerze. Zmiany wysyłają się same po chwili, a apka sprawdza nowości co 20 s i po powrocie do niej. Przycisk „Zapisz / odśwież” robi to od razu.
 - Przy każdej piosence: BPM, liczba taktów i wersów.
 
+- Bity wgrane z góry (dodają się same przy pierwszym uruchomieniu, raz na urządzenie): **SMUTAS BOOM BAP DEMON** (92 BPM, h-moll) – w Banku bitów i jako gotowa piosenka z ustawioną siatką taktów i intro w taktach 1–8.
+
 ## Bit
 - Panel „Bit” (BPM, tempo, początek taktu) zwija się po stuknięciu nagłówka; zwinięty pokazuje tylko nazwę pliku, BPM i liczbę taktów.
 - Przy nowej piosence albo zmianie bitu można wybrać bit z Banku bitów („Wybierz z banku bitów” / „Z banku”), z odsłuchem przed wyborem; przejmuje nazwę i tempo z banku.

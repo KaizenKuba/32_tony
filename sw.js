@@ -1,7 +1,7 @@
 // Cache powłoki aplikacji – działa offline po pierwszym otwarciu.
-const CACHE = 'wersy-v24';
+const CACHE = 'wersy-v25';
 const FILES = ['./', 'index.html', 'styles.css', 'manifest.webmanifest',
-  'js/app.js', 'js/audio.js', 'js/analyze.js', 'js/db.js', 'js/sync.js', 'js/config.js',
+  'js/app.js', 'js/audio.js', 'js/analyze.js', 'js/db.js', 'js/sync.js', 'js/config.js', 'js/presets.js',
   'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', e => {
